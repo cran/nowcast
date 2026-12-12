@@ -1,7 +1,7 @@
-a105cc7df6a94ba8293461cf7eaa85d7 *DESCRIPTION
+691eed30cd53a3b8bae0bbcffad77204 *DESCRIPTION
 50c79094b09c2f83ff2f21e80ebd0766 *LICENSE
 9dc6b327fe1c52385cdf875a828507b5 *NAMESPACE
-4350e12a50a1d187a6f16ed30eab3fc6 *NEWS.md
+317e30ac49245cedf1ffa155d90b7caf *NEWS.md
 388719d638b48370c351368a99ff3265 *R/compute.R
 ec42433b599fdeaf89c0cbc2241651eb *R/nc_align.R
 f450751d07e8faf2baad296cac5cb414 *R/nc_backtest.R
@@ -11,7 +11,7 @@ b6eebe15f602fff26d88b7552fac9477 *R/nc_evaluate.R
 1859b2270fd76a7ee3f22973f7bef98d *R/nowcast-package.R
 48ab7e360a4b99297a95844503d47d6b *R/plot.R
 46615cd8062bc19a2e827be9be2b2fb9 *R/predict.R
-ca2a6539357d999e61f21eb3d40c6f02 *R/print.R
+f291c95153b302c091027195c954af86 *R/print.R
 e625437e03674c69b027e39c3e7f161b *R/utils.R
 76e123f5dcc8dee07678412adc0a2a84 *build/partial.rdb
 7984643287593a9a23c2c4f1bdb507e8 *inst/WORDLIST
@@ -35,13 +35,13 @@ f906ae01d3569a3a3ff4e865f7c227b0 *man/print.nc_dataset.Rd
 118675dea0304b7b0f05a4bb72991341 *man/summary.nowcast_backtest.Rd
 6e30bac1f94b371c1473323c199bb28b *man/summary.nowcast_result.Rd
 6eba0c19d5c6a44368a5a9ff1ac7015f *tests/testthat.R
-853f89b3b3fe8a3f8f04f3c6c6f48865 *tests/testthat/Rplots.pdf
+19bab444320e724fe94cfc2c62088e09 *tests/testthat/Rplots.pdf
 4ee2dcf59f0cbba64add3b63e27471f3 *tests/testthat/helper-data.R
 9fb3a316c2be96ff59bfe1d44e848c9e *tests/testthat/test-compute.R
 e9bf8366ab09f469fe0243cabc7552ac *tests/testthat/test-nc_align.R
 735678f6f123e10cc9b1ce7707fb8ef5 *tests/testthat/test-nc_backtest.R
 e541b253427e0532a44044bcea600ed8 *tests/testthat/test-nc_bridge.R
-696da32cba5e8a50d3ba6d67dd7de7f5 *tests/testthat/test-nc_evaluate.R
+310c87cfdca97fdbfce3d7c3e97a3542 *tests/testthat/test-nc_evaluate.R
 9e180f2c1baf7f5febfbca5c1df184a0 *tests/testthat/test-nc_transform.R
 8ddd0c96d7ff65907e222e16ef8f09b4 *tests/testthat/test-plot.R
 c504c1b33a2bd002e13602f03c4e1556 *tests/testthat/test-predict.R

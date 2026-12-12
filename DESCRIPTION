@@ -1,7 +1,7 @@
 Package: nowcast
 Title: Economic Nowcasting with Bridge Equations and Real-Time
         Evaluation
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: person("Charles", "Coverdale", email = "charlesfcoverdale@gmail.com",
     role = c("aut", "cre", "cph"))
 Description: Provides bridge equations with optional autoregressive terms for
@@ -16,7 +16,8 @@ Description: Provides bridge equations with optional autoregressive terms for
 License: MIT + file LICENSE
 Encoding: UTF-8
 Language: en-US
-URL: https://github.com/charlescoverdale/nowcast
+URL: https://charlescoverdale.github.io/nowcast/,
+        https://github.com/charlescoverdale/nowcast
 BugReports: https://github.com/charlescoverdale/nowcast/issues
 RoxygenNote: 7.3.3
 Depends: R (>= 4.1.0)
@@ -24,8 +25,8 @@ Imports: cli (>= 3.6.0), grDevices, graphics, stats
 Suggests: spelling, testthat (>= 3.0.0)
 Config/testthat/edition: 3
 NeedsCompilation: no
-Packaged: 2026-03-21 09:51:26 UTC; charlescoverdale
+Packaged: 2026-12-08 16:01:30 UTC; charlescoverdale
 Author: Charles Coverdale [aut, cre, cph]
 Maintainer: Charles Coverdale <charlesfcoverdale@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-03-25 21:00:03 UTC
+Date/Publication: 2026-12-12 12:10:02 UTC
